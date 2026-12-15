@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etExpenseTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_input_field"
+        android:hint="What did you spend on?"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etExpenseAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_input_field"
+        android:hint="Amount (NPR)"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="12dp"/>
+
+    <Spinner
+        android:id="@+id/etExpenseCategory"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/bg_input_field"
+        android:layout_marginBottom="12dp"/>
+
+    <Spinner
+        android:id="@+id/etExpensePet"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/bg_input_field"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etExpenseDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_input_field"
+        android:hint="Tap to choose date"
+        android:focusable="false"
+        android:clickable="true"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etExpenseNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="60dp"
+        android:background="@drawable/bg_input_field"
+        android:hint="Notes (optional)"
+        android:gravity="top|start"
+        android:inputType="textMultiLine"/>
+
+</LinearLayout>

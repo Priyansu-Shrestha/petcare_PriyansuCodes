@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="66dp"
+    android:orientation="horizontal"
+    android:background="@color/surface"
+    android:elevation="16dp"
+    android:weightSum="5">
+
+    <LinearLayout android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_nav_home" app:tint="@color/text_secondary" xmlns:app="http://schemas.android.com/apk/res-auto"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textSize="10sp" android:textColor="@color/text_secondary" android:layout_marginTop="3dp"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/navAddPet" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_nav_pets" app:tint="@color/text_secondary" xmlns:app="http://schemas.android.com/apk/res-auto"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pets" android:textSize="10sp" android:textColor="@color/text_secondary" android:layout_marginTop="3dp"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/navRoutines" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_nav_routines" app:tint="@color/text_secondary" xmlns:app="http://schemas.android.com/apk/res-auto"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Routines" android:textSize="10sp" android:textColor="@color/text_secondary" android:layout_marginTop="3dp"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/navExpenses" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_nav_expenses" app:tint="@color/primary" xmlns:app="http://schemas.android.com/apk/res-auto"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Expenses" android:textSize="10sp" android:textStyle="bold" android:textColor="@color/primary" android:layout_marginTop="3dp"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/navProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_nav_profile" app:tint="@color/text_secondary" xmlns:app="http://schemas.android.com/apk/res-auto"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Profile" android:textSize="10sp" android:textColor="@color/text_secondary" android:layout_marginTop="3dp"/>
+    </LinearLayout>
+
+</LinearLayout>
